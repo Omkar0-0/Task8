@@ -28,22 +28,8 @@ A clean and responsive blog layout built with Bootstrap 5.
 ```
 taskeight/
 ├── index.html          # Main blog page
-├── README.md           # Info file
-├── .gitignore          # Git ignore rules
-├── git-setup.bat       # Git helper script
-└── .vscode/            # VS Code settings
-    └── settings.json   # Live Server configuration
+└── README.md           # Info file
 ```
-
-## Git Setup
-
-This project is already initialized as a Git repository. To get started:
-
-1. **Run the helper script**: Double-click `git-setup.bat` to check Git status
-2. **Add files**: `git add .`
-3. **Commit changes**: `git commit -m "Initial commit"`
-4. **Add remote** (optional): `git remote add origin YOUR_REPO_URL`
-5. **Push to remote** (optional): `git push -u origin main`
 
 ## Credits
 
